@@ -21,7 +21,7 @@ The current research files have been revised to remove third-party forum posts a
 
 ## Phase 2 — Distribution and host checks
 
-The same current-file snapshot passed package validation and the distribution tests in the former private archive. Its successful source build is recorded in [run 51419719898](https://github.com/chrisdev5341/Honestly-archive-2/actions/runs/51419719898). The validation workflow on this repository passed and produced the current downloadable artifact. The stale checksum file was deliberately not copied. The workflow generates and verifies a fresh `SHA256SUMS.txt` from the exact ZIP and Project-context files in each main-branch build artifact. The latest verified build is [run 51423328335](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335).
+The same current-file snapshot passed package validation and the distribution tests in the former private archive. Its successful source build is recorded in [run 51419719898](https://github.com/chrisdev5341/Honestly-archive-2/actions/runs/51419719898). The validation workflow on this repository passed and produced the current downloadable artifact. The stale checksum file was deliberately not copied. The workflow generates and verifies a fresh `SHA256SUMS.txt` from the exact ZIP and Project-context files in each main-branch build artifact. The current successful build can be found on the [Skill package workflow page](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml).
 
 - [x] Run `python scripts/package_skill.py --check-only` for the source snapshot.
 - [x] Run `python -m unittest discover -s tests -p 'test_skill_distribution.py' -v` for the source snapshot.
@@ -36,7 +36,7 @@ The same current-file snapshot passed package validation and the distribution te
 ## Phase 3 — Public repository follow-up and first versioned release
 
 - [ ] Complete an independent human rights/provenance review against the exact release files and all referenced sources.
-- [x] Confirm that this repository's secret scan passes with no findings reported in the latest run: [run 51423328351](https://github.com/chrisdev5341/Honestly/actions/runs/51423328351).
+- [x] Confirm that the latest completed secret scan passed with no findings reported; see the [Secret scan workflow]( https://github.com/chrisdev5341/Honestly/actions/workflows/secret-scan.yml ).
 - [ ] Confirm the GitHub security-reporting route and the available security settings.
 - [ ] Confirm branch protection for `main`, including required validation checks where supported.
 - [ ] Review the final README, release metadata, and public GitHub profile with a trusted adult.
