@@ -1,8 +1,8 @@
 # Public repository and first versioned release checklist
 
-**Current status:** HONESTLY is a publicly available pre-alpha project. The source repository became public on 23 December 2026. This is the initial public publication of the source repository; no tagged GitHub Release or stable version has been created yet. This repository is a clean snapshot of the reviewed current files. It was initialized with a new Git history and no old commits, branches, tags, or pull requests were imported. The former working repository is retained separately as the private `Honestly-archive-2` archive; keep that archive private because it contains earlier research versions and closed PR #1.
+**Current status:** HONESTLY is a publicly available pre-alpha project. The source repository and first downloadable alpha pre-release (`v0.1.0-alpha.1`) were published on 23 December 2026. No stable version has been published. This repository is a clean snapshot of the reviewed current files. It was initialized with a new Git history and no old commits, branches, tags, or pull requests were imported. The former working repository is retained separately as the private `Honestly-archive-2` archive; keep that archive private because it contains earlier research versions and closed PR #1. This repository is a clean snapshot of the reviewed current files. It was initialized with a new Git history and no old commits, branches, tags, or pull requests were imported. The former working repository is retained separately as the private `Honestly-archive-2` archive; keep that archive private because it contains earlier research versions and closed PR #1.
 
-The current research files have been revised to remove third-party forum posts and replace extended software-documentation descriptions with concise source identifiers and links. Source-by-source rights and provenance review is still incomplete. The repository is already public, so these checks are now follow-up actions before creating a tagged GitHub Release or distributing further versions.
+The initial alpha release workflow completed successfully and required confirmation of a trusted-adult review of the distributable package and the public profile. Those confirmations are release-workflow attestations, not independent legal advice or a guarantee of non-infringement. The broader source-by-source rights and provenance review of the research materials is still incomplete and should be completed before subsequent releases.
 
 ## Phase 1 — Repository and content preparation
 
@@ -15,8 +15,9 @@ The current research files have been revised to remove third-party forum posts a
 - [x] Retain the former repository separately as `Honestly-archive-2`; keep it private because its history and closed PR #1 contain earlier research material.
 - [x] Run Gitleaks 8.30.1 against the former private archive: 87 commits across all refs and its retained PR #1 patch were scanned, with no leaks reported. See [archive secret-scan run 51419719948](https://github.com/chrisdev5341/Honestly-archive-2/actions/runs/51419719948). This is not a scan of this new repository.
 - [x] Confirm that this repository's own full-history Gitleaks workflow passes after the clean snapshot was committed. [Latest full-history scan, run 51428361473](https://github.com/chrisdev5341/Honestly/actions/runs/51428361473) completed successfully with no leaks reported.
-- [ ] Have the project maintainer and a trusted adult reviewer check the Skill's human-authored contribution, any AI-assisted drafting, and every third-party element against its source licence or applicable legal basis. See `docs/research/RIGHTS_AND_REUSE.md` and `NOTICE`.
-- [ ] Review the owner's public GitHub profile and all user-visible repository metadata for personal information.
+- [x] Record that the pre-release workflow required and received confirmation of a trusted-adult review of authorship, AI-assisted drafting, and third-party material in the distributable package. This is an attestation, not a legal clearance. See `docs/research/RIGHTS_AND_REUSE.md` and `NOTICE`.
+- [ ] Complete a separate source-by-source rights and provenance review of the wider research documentation before subsequent releases.
+- [x] Record that the pre-release workflow required and received confirmation of a trusted-adult review of the public profile and repository metadata.
 - [x] Confirm that the old archive remains private and is separate from the public source repository.
 - [x] Add a manual GitHub Actions pre-release workflow that rebuilds and tests the distribution, generates and verifies checksums, and creates a GitHub pre-release only after both publication-review confirmations are supplied.
 
@@ -36,18 +37,18 @@ The same current-file snapshot passed package validation and the distribution te
 
 ## Phase 3 — Public repository follow-up and first versioned release
 
-- [ ] Complete an independent human rights/provenance review against the exact release files and all referenced sources.
+- [ ] Complete an independent source-by-source rights/provenance review of all research references before the next release. The initial workflow's rights-review confirmation covered the distributable package and is not a full research audit.
 - [x] Confirm that the latest completed secret scan passed with no findings reported; see the [Secret scan workflow](https://github.com/chrisdev5341/Honestly/actions/workflows/secret-scan.yml).
 - [ ] Confirm the GitHub security-reporting route and the available security settings.
 - [ ] Confirm branch protection for `main`, including required validation checks where supported.
-- [ ] Review the final README, release metadata, and public GitHub profile with a trusted adult.
+- [x] Record that the release workflow required and received confirmation of a trusted-adult review of the public profile and release information.
 - [x] Confirm that this clean repository is public (23 December 2026).
-- [ ] After a trusted adult has reviewed the included material and the public profile, run the [Publish HONESTLY pre-release workflow](https://github.com/chrisdev5341/Honestly/actions/workflows/publish-release.yml) on `main` with version `v0.1.0-alpha.1` and both review confirmations checked. The workflow rebuilds, tests, creates checksums, and creates the GitHub pre-release with the three distribution assets.
-- [x] Configure the release workflow to attach `honestly.zip`, `HONESTLY_PROJECT_CONTEXT.md`, and matching `SHA256SUMS.txt` automatically when the pre-release is created.
-- [ ] State clearly in the release notes that behavioral efficacy has not yet been established and list only host surfaces that were actually tested.
+- [x] Publish `v0.1.0-alpha.1` using the [Publish HONESTLY pre-release workflow](https://github.com/chrisdev5341/Honestly/actions/runs/51429175131). The workflow rebuilt and tested the distribution, generated and verified checksums, and created the GitHub pre-release.
+- [x] Attach `honestly.zip`, `HONESTLY_PROJECT_CONTEXT.md`, and matching `SHA256SUMS.txt` to the release. All three assets are uploaded.
+- [x] State in the release notes that behavioral efficacy has not yet been established and identify the Claude web-app smoke test as the only tested host surface.
 
 ## Status and claims
 
-This repository contains a clean file snapshot, not a history rewrite of the former archive. The source repository is public; the old `Honestly-archive-2` repository and its historical PR #1 remain private if the goal is to keep earlier research versions inaccessible. The clean history does not itself establish copyright clearance. No tagged GitHub Release has been created yet.
+This repository contains a clean file snapshot, not a history rewrite of the former archive. The source repository and `v0.1.0-alpha.1` release are public; the old `Honestly-archive-2` repository and its historical PR #1 remain private if the goal is to keep earlier research versions inaccessible. The clean history and alpha publication do not themselves establish full copyright clearance.
 
 HONESTLY is an experimental, pre-alpha Agent Skill. Its research is a selective, evidence-informed narrative review, not a systematic review or meta-analysis. The research informs the Skill's design but does not establish that the Skill improves model behavior. A successful package build or installation is not evidence of behavioral efficacy.
