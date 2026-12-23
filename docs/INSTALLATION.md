@@ -1,6 +1,6 @@
 # Install HONESTLY
 
-**Project status:** Pre-alpha release candidate; the first public release has not yet been published. These are documented installation instructions, not proof of a tested integration. Host-specific smoke tests are still pending, and no behavioral improvement is claimed.
+**Project status:** Publicly published pre-alpha project; the source repository became public on 23 December 2026. No tagged GitHub Release or stable version has been created yet. These are documented installation instructions, not proof of a tested integration. Only the Claude web-app browser installation and basic invocation path have been smoke-tested; other host surfaces remain untested. No behavioral improvement is claimed.
 
 ## Before you begin
 
@@ -10,7 +10,7 @@ The easiest option is to download the ready-made Skill ZIP from the latest [GitH
 - **HONESTLY_PROJECT_CONTEXT.md** is a single-file fallback for ChatGPT Projects.
 - The repository's **Code → Download ZIP** download is the full source repository. It is not the same as honestly.zip.
 
-The first public release has not yet been published. The release assets will become available here after the remaining package inspection, checksums, and host smoke tests are complete.
+The source repository is publicly available. A tagged GitHub Release has not yet been created. Until one is published, the current build artifact can be downloaded from the [latest successful package-validation workflow](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335). The artifact is temporary and is scheduled to expire on 6 January 2027.
 
 The Skill's source folder is:
 
