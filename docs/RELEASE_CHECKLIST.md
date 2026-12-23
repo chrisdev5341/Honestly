@@ -36,7 +36,7 @@ The same current-file snapshot passed package validation and the distribution te
 ## Phase 3 — Public repository follow-up and first versioned release
 
 - [ ] Complete an independent human rights/provenance review against the exact release files and all referenced sources.
-- [x] Confirm that the latest completed secret scan passed with no findings reported; see the [Secret scan workflow]( https://github.com/chrisdev5341/Honestly/actions/workflows/secret-scan.yml ).
+- [x] Confirm that the latest completed secret scan passed with no findings reported; see the [Secret scan workflow](https://github.com/chrisdev5341/Honestly/actions/workflows/secret-scan.yml).
 - [ ] Confirm the GitHub security-reporting route and the available security settings.
 - [ ] Confirm branch protection for `main`, including required validation checks where supported.
 - [ ] Review the final README, release metadata, and public GitHub profile with a trusted adult.
