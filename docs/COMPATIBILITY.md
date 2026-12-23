@@ -1,7 +1,7 @@
 # Platform compatibility and test status
 
 **Status date:** December 23, 2026  
-**Project stage:** Pre-alpha release candidate; first public release not yet published
+**Project stage:** Publicly published pre-alpha project; repository public since 23 December 2026; no tagged GitHub Release yet
 
 This page separates three different things:
 
