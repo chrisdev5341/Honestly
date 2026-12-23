@@ -31,7 +31,7 @@ The same current-file snapshot passed package validation and the distribution te
 - [x] Record the successful Claude browser smoke test in `docs/COMPATIBILITY.md`. Other Claude surfaces and hosts remain "Not tested".
 - [x] Run the package-validation workflow in this new repository and confirm that all checks pass. [Run 51422813020](https://github.com/chrisdev5341/Honestly/actions/runs/51422813020) completed successfully.
 - [ ] Download and inspect the new repository's build artifact.
-- [ ] Generate and verify fresh SHA-256 checksums for the exact new `honestly.zip` and `HONESTLY_PROJECT_CONTEXT.md` files.
+- [x] Generate and verify fresh SHA-256 checksums for the exact new `honestly.zip` and `HONESTLY_PROJECT_CONTEXT.md` files. The checksum step passed in [run 51423180325](https://github.com/chrisdev5341/Honestly/actions/runs/51423180325); the checksum file is included in that run's downloadable artifact.
 
 ## Phase 3 — Public release (not started)
 
