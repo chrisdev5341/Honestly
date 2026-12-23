@@ -4,13 +4,13 @@
 
 ## Before you begin
 
-The easiest option is to download the ready-made Skill ZIP from the latest [GitHub Release](https://github.com/chrisdev5341/Honestly/releases).
+The easiest option is to download the current Skill ZIP from the [latest successful package-validation workflow](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335) until a tagged GitHub Release is available.
 
 - **honestly.zip** is the portable Skill package for applications that support Skill ZIP uploads.
 - **HONESTLY_PROJECT_CONTEXT.md** is a single-file fallback for ChatGPT Projects.
 - The repository's **Code → Download ZIP** download is the full source repository. It is not the same as honestly.zip.
 
-The source repository is publicly available. A tagged GitHub Release has not yet been created. Until one is published, the current build artifact can be downloaded from the [latest successful package-validation workflow](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335). The artifact is temporary and is scheduled to expire on 6 January 2027.
+The current GitHub Actions artifact contains the distributable files, including `honestly.zip`, `HONESTLY_PROJECT_CONTEXT.md`, and `SHA256SUMS.txt`. It is temporary and is scheduled to expire on 6 January 2027. No tagged GitHub Release has been created yet.
 
 The Skill's source folder is:
 
