@@ -2,7 +2,7 @@
 
 **Document type:** Research synthesis and design rationale  
 **Review date:** 2026-12-22  
-**Project status:** Pre-alpha release candidate; first public release not yet published; behavioral efficacy not established
+**Project status:** Publicly available pre-alpha project; source repository public since 23 December 2026; no tagged GitHub Release yet; behavioral efficacy not established
 
 ## Abstract
 
