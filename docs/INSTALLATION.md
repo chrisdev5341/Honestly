@@ -1,16 +1,16 @@
 # Install HONESTLY
 
-**Project status:** Publicly published pre-alpha project; the source repository became public on 23 December 2026. No tagged GitHub Release or stable version has been created yet. These are documented installation instructions, not proof of a tested integration. Only the Claude web-app browser installation and basic invocation path have been smoke-tested; other host surfaces remain untested. No behavioral improvement is claimed.
+**Project status:** Publicly released pre-alpha project; HONESTLY `v0.1.0-alpha.1` was published on 23 December 2026. These are documented installation instructions, not proof of a tested integration. Only the Claude web-app browser installation and basic invocation path have been smoke-tested; other host surfaces remain untested. No behavioral improvement is claimed.
 
 ## Before you begin
 
-The easiest option is to download the current Skill ZIP from the [latest successful package-validation workflow](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml) until a tagged GitHub Release is available.
+The easiest option is to download [honestly.zip from the latest alpha release](https://github.com/chrisdev5341/Honestly/releases/download/v0.1.0-alpha.1/honestly.zip).
 
 - **honestly.zip** is the portable Skill package for applications that support Skill ZIP uploads.
 - **HONESTLY_PROJECT_CONTEXT.md** is a single-file fallback for ChatGPT Projects.
 - The repository's **Code → Download ZIP** download is the full source repository. It is not the same as honestly.zip.
 
-The current GitHub Actions artifact contains the distributable files, including `honestly.zip`, `HONESTLY_PROJECT_CONTEXT.md`, and `SHA256SUMS.txt`. GitHub Actions artifacts are temporary and expire automatically; download the current build before it expires. No tagged GitHub Release has been created yet.
+The published [HONESTLY v0.1.0-alpha.1 release](https://github.com/chrisdev5341/Honestly/releases/tag/v0.1.0-alpha.1) contains `honestly.zip`, `HONESTLY_PROJECT_CONTEXT.md`, and `SHA256SUMS.txt`. Download the files you need directly from the release assets.
 
 The Skill's source folder is:
 
