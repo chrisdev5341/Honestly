@@ -85,9 +85,9 @@ jobs:
 
           ## Included files
 
-          - `honestly.zip`: the installable Skill, references, examples, Apache-2.0 license text, and project NOTICE.
-          - `HONESTLY_PROJECT_CONTEXT.md`: the context-file alternative for supported chatbot Projects.
-          - `SHA256SUMS.txt`: SHA-256 checksums for both distribution files.
+          - honestly.zip: the installable Skill, references, examples, Apache-2.0 license text, and project NOTICE.
+          - HONESTLY_PROJECT_CONTEXT.md: the context-file alternative for supported chatbot Projects.
+          - SHA256SUMS.txt: SHA-256 checksums for both distribution files.
 
           ## Compatibility and limitations
 
@@ -103,6 +103,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ inputs.version }}
+          SOURCE_SHA: ${{ steps.source.outputs.sha }}
         run: |
           set -euo pipefail
           gh release create "$VERSION" \
