@@ -46,7 +46,7 @@ Do not assume that a prompt alone makes all generated wording the user's copyrig
 
 ## 6. Required follow-up review after repository publication
 
-The source repository has already been made public. Before creating a tagged GitHub Release or making further distributions, the maintainer and a trusted adult reviewer should:
+The source repository and first alpha pre-release (`v0.1.0-alpha.1`) are now public. The release workflow required explicit confirmation of a trusted-adult review of the distributable package and public profile. Those confirmations do not constitute independent legal advice or a guarantee of non-infringement. Before subsequent versioned releases, the maintainer and a trusted adult reviewer should still:
 - check the source and licence for each non-bibliographic item included in the repository and Skill package;
 - compare substantial summaries against the original sources to identify overly close wording or structure;
 - verify every important claim and bibliographic record against a primary source;
