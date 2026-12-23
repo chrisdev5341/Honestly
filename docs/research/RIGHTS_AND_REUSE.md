@@ -62,7 +62,7 @@ This repository was created from a reviewed snapshot of the current files, with 
 
 The former working repository is retained separately as `Honestly-archive-2`. It remains private because earlier commits and closed PR #1 contain previous research versions and third-party forum references. Keep that archive private if the requirement is that those earlier materials must not be publicly accessible.
 
-A clean Git history is a visibility measure, not legal clearance. The source-by-source review described above remains outstanding after the initial repository publication. Editing the current files or starting a clean repository does not establish that every summary, reference, or third-party element was lawful to publish. Complete this review before creating a tagged GitHub Release or making further distributions.
+A clean Git history is a visibility measure, not legal clearance. The broader source-by-source review described above remains outstanding after the initial repository publication and alpha release. Editing the current files or starting a clean repository does not establish that every summary, reference, or third-party element was lawful to publish. Complete this review before subsequent versioned releases or further distributions.
 
 ## 8. Reference guidance
 
