@@ -1,0 +1,112 @@
+name: Publish HONESTLY pre-release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version tag"
+        required: true
+        type: string
+        default: "v0.1.0-alpha.1"
+      confirm_rights_review:
+        description: "A trusted adult and I reviewed authorship, AI-assisted drafting, and third-party material in the distributable package."
+        required: true
+        type: boolean
+        default: false
+      confirm_profile_review:
+        description: "A trusted adult and I reviewed the public GitHub profile and repository metadata for personal information."
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: honestly-release-${{ inputs.version }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: ${{ inputs.confirm_rights_review == true && inputs.confirm_profile_review == true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the selected source commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Validate release version
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+-alpha\.[0-9]+$ ]]; then
+            echo "::error::Use an alpha pre-release tag such as v0.1.0-alpha.1."
+            exit 1
+          fi
+
+      - name: Validate Skill metadata and linked resources
+        run: python scripts/package_skill.py --check-only
+
+      - name: Run distribution tests
+        run: python -m unittest discover -s tests -p "test_skill_distribution.py" -v
+
+      - name: Build distributable files
+        run: python scripts/package_skill.py
+
+      - name: Generate and verify SHA-256 checksums
+        run: |
+          set -euo pipefail
+          cd dist
+          sha256sum honestly.zip HONESTLY_PROJECT_CONTEXT.md > SHA256SUMS.txt
+          sha256sum --check SHA256SUMS.txt
+
+      - name: Prepare release notes
+        env:
+          VERSION: ${{ inputs.version }}
+          SOURCE_SHA: ${{ github.sha }}
+        run: |
+          cat > RELEASE_NOTES.md <<EOF
+          # HONESTLY ${VERSION}
+
+          HONESTLY is an experimental, pre-alpha Agent Skill and behavioral framework.
+
+          ## Included files
+
+          - `honestly.zip`: the installable Skill, references, examples, Apache-2.0 license text, and project NOTICE.
+          - `HONESTLY_PROJECT_CONTEXT.md`: the context-file alternative for supported chatbot Projects.
+          - `SHA256SUMS.txt`: SHA-256 checksums for both distribution files.
+
+          ## Compatibility and limitations
+
+          - A basic installation and invocation smoke test passed in the Claude web app in a browser on 23 December 2026.
+          - Other host surfaces have not been independently smoke-tested.
+          - This release does not establish that HONESTLY improves model behavior. No controlled behavioral-efficacy result is claimed.
+          - HONESTLY is behavioral guidance, not a security boundary or a guarantee of correct answers.
+
+          Source commit: ${SOURCE_SHA}
+          EOF
+
+      - name: Create GitHub pre-release and upload distribution assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          gh release create "$VERSION" \
+            dist/honestly.zip \
+            dist/HONESTLY_PROJECT_CONTEXT.md \
+            dist/SHA256SUMS.txt \
+            --repo "$GITHUB_REPOSITORY" \
+            --target main \
+            --title "HONESTLY $VERSION" \
+            --prerelease \
+            --notes-file RELEASE_NOTES.md
