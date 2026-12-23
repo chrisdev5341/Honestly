@@ -44,9 +44,9 @@ If generative AI is used to draft, summarise, or edit research text, a human mai
 
 Do not assume that a prompt alone makes all generated wording the user's copyright. Under Dutch and EU copyright principles, protection depends on sufficient human creative choices being reflected in the final expression. The precise assessment is fact-specific. This policy does not certify who owns any particular passage.
 
-## 6. Required review before release
+## 6. Required follow-up review after repository publication
 
-Before a public release, the maintainer and a trusted adult reviewer should:
+The source repository has already been made public. Before creating a tagged GitHub Release or making further distributions, the maintainer and a trusted adult reviewer should:
 - check the source and licence for each non-bibliographic item included in the repository and Skill package;
 - compare substantial summaries against the original sources to identify overly close wording or structure;
 - verify every important claim and bibliographic record against a primary source;
@@ -62,7 +62,7 @@ This repository was created from a reviewed snapshot of the current files, with 
 
 The former working repository is retained separately as `Honestly-archive-2`. It remains private because earlier commits and closed PR #1 contain previous research versions and third-party forum references. Keep that archive private if the requirement is that those earlier materials must not be publicly accessible.
 
-A clean Git history is a visibility measure, not legal clearance. The source-by-source review described above is still required before public release. Editing the current files or starting a clean repository does not establish that every summary, reference, or third-party element is lawful to publish.
+A clean Git history is a visibility measure, not legal clearance. The source-by-source review described above remains outstanding after the initial repository publication. Editing the current files or starting a clean repository does not establish that every summary, reference, or third-party element was lawful to publish. Complete this review before creating a tagged GitHub Release or making further distributions.
 
 ## 8. Reference guidance
 
