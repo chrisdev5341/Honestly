@@ -1,6 +1,6 @@
 # Contributing to HONESTLY
 
-HONESTLY is a publicly available pre-alpha project. Its source repository was made public on 23 December 2026; no tagged GitHub Release or stable version has been published yet. The goal is to improve the quality of AI assistance through clear, testable guidance—not to add more rules or documentation for their own sake.
+HONESTLY is a publicly available pre-alpha project. Its source repository and first alpha pre-release (`v0.1.0-alpha.1`) were published on 23 December 2026. No stable version has been published. The goal is to improve the quality of AI assistance through clear, testable guidance—not to add more rules or documentation for their own sake.
 
 ## Before changing the project
 
