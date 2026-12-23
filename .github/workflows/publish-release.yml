@@ -28,10 +28,24 @@ concurrency:
 
 jobs:
   publish:
-    if: ${{ inputs.confirm_rights_review == true && inputs.confirm_profile_review == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Require publication reviews
+        env:
+          RIGHTS_REVIEW: ${{ inputs.confirm_rights_review }}
+          PROFILE_REVIEW: ${{ inputs.confirm_profile_review }}
+        run: |
+          set -euo pipefail
+          if [[ "$RIGHTS_REVIEW" != "true" ]]; then
+            echo "::error::A trusted adult must review the authorship, AI-assisted drafting, and third-party material in the distributable package before release."
+            exit 1
+          fi
+          if [[ "$PROFILE_REVIEW" != "true" ]]; then
+            echo "::error::A trusted adult must review the public GitHub profile and repository metadata for personal information before release."
+            exit 1
+          fi
+
       - name: Check out the selected source commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
