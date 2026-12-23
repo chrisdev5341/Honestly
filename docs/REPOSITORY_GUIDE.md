@@ -150,6 +150,7 @@ The `.github/` folder controls how GitHub presents contribution forms and runs a
 | `.github/dependabot.yml` | Configures automated dependency update proposals for GitHub Actions | Helps keep the workflow's external actions maintained | No |
 | `.github/workflows/skill-package.yml` | Runs package validation, tests, and package builds in GitHub Actions | Catches structural and packaging errors before changes are merged; release/evaluation artifacts are not uploaded from pull requests | No |
 | `.github/workflows/secret-scan.yml` | Runs Gitleaks over the full Git history available in this repository | Checks for committed passwords, API keys, and tokens on pushes and pull requests | No |
+| `.github/workflows/publish-release.yml` | Manually publishes a validated alpha pre-release after rights and profile review confirmations | Rebuilds the Skill, tests the package, verifies checksums, and attaches the ZIP and context files to a GitHub Release | No |
 
 The workflow checks the Skill's structure and packaging. It does **not** test whether the AI follows the behavioral principles in real conversations.
 
