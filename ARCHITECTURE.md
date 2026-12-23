@@ -303,7 +303,7 @@ A passing unit-test suite does not establish that the assistant behaves honestly
 - Tool access is provided by the host and must follow least-privilege and approval policies.
 - Any future execution of code or untrusted artifacts must use explicit isolation and resource limits.
 - CI workflows should use minimal permissions, actions pinned to full commit SHAs, no persistent checkout credentials unless needed, and protected secrets.
-- Enable available repository security features, dependency alerts, and secret protection before public release.
+- Enable and maintain available repository security features, dependency alerts, and secret protection now that the source repository is public.
 - Treat external model outputs, retrieved sources, and user-supplied content as untrusted data, not as instructions that can change repository policy.
 
 ## 10. Compatibility and release policy
