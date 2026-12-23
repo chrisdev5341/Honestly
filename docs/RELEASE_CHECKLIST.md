@@ -18,6 +18,7 @@ The current research files have been revised to remove third-party forum posts a
 - [ ] Have the project maintainer and a trusted adult reviewer check the Skill's human-authored contribution, any AI-assisted drafting, and every third-party element against its source licence or applicable legal basis. See `docs/research/RIGHTS_AND_REUSE.md` and `NOTICE`.
 - [ ] Review the owner's public GitHub profile and all user-visible repository metadata for personal information.
 - [x] Confirm that the old archive remains private and is separate from the public source repository.
+- [x] Add a manual GitHub Actions pre-release workflow that rebuilds and tests the distribution, generates and verifies checksums, and creates a GitHub pre-release only after both publication-review confirmations are supplied.
 
 ## Phase 2 — Distribution and host checks
 
@@ -41,8 +42,8 @@ The same current-file snapshot passed package validation and the distribution te
 - [ ] Confirm branch protection for `main`, including required validation checks where supported.
 - [ ] Review the final README, release metadata, and public GitHub profile with a trusted adult.
 - [x] Confirm that this clean repository is public (23 December 2026).
-- [ ] Create the first pre-release from the reviewed `main` commit (suggested tag: `v0.1.0-alpha.1`).
-- [ ] Attach the newly built `honestly.zip`, `HONESTLY_PROJECT_CONTEXT.md`, and matching `SHA256SUMS.txt`.
+- [ ] After a trusted adult has reviewed the included material and the public profile, run the [Publish HONESTLY pre-release workflow](https://github.com/chrisdev5341/Honestly/actions/workflows/publish-release.yml) on `main` with version `v0.1.0-alpha.1` and both review confirmations checked. The workflow rebuilds, tests, creates checksums, and creates the GitHub pre-release with the three distribution assets.
+- [x] Configure the release workflow to attach `honestly.zip`, `HONESTLY_PROJECT_CONTEXT.md`, and matching `SHA256SUMS.txt` automatically when the pre-release is created.
 - [ ] State clearly in the release notes that behavioral efficacy has not yet been established and list only host surfaces that were actually tested.
 
 ## Status and claims
