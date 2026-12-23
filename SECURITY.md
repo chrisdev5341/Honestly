@@ -1,6 +1,6 @@
 # Security policy
 
-HONESTLY is a publicly available pre-alpha project. Its source repository was made public on 23 December 2026; no tagged GitHub Release or stable version has been published yet. The `main` branch is the only maintained branch.
+HONESTLY is a publicly available pre-alpha project. Its source repository and first alpha pre-release (`v0.1.0-alpha.1`) were published on 23 December 2026. No stable version has been published. The `main` branch is the only maintained branch.
 
 ## Scope
 
