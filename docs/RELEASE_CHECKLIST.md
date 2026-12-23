@@ -21,7 +21,7 @@ The current research files have been revised to remove third-party forum posts a
 
 ## Phase 2 — Distribution and host checks
 
-The same current-file snapshot passed package validation and the distribution tests in the former private archive. Its successful source build is recorded in [run 51419719898](https://github.com/chrisdev5341/Honestly-archive-2/actions/runs/51419719898). The new repository's validation workflow completed successfully and produced a downloadable build artifact. The old checksum file was deliberately not copied because checksums must match the exact generated files.
+The same current-file snapshot passed package validation and the distribution tests in the former private archive. Its successful source build is recorded in [run 51419719898](https://github.com/chrisdev5341/Honestly-archive-2/actions/runs/51419719898). The validation workflow on this repository passed for the initial clean snapshot and produced a downloadable artifact. The stale checksum file was deliberately not copied. The workflow now generates and verifies a fresh `SHA256SUMS.txt` from the exact ZIP and Project-context files in each main-branch build artifact; verify this step on the latest run.
 
 - [x] Run `python scripts/package_skill.py --check-only` for the source snapshot.
 - [x] Run `python -m unittest discover -s tests -p 'test_skill_distribution.py' -v` for the source snapshot.
