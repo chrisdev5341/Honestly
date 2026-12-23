@@ -1,6 +1,6 @@
 # Public repository and first versioned release checklist
 
-**Current status:** HONESTLY is a publicly available pre-alpha project. The source repository and first downloadable alpha pre-release (`v0.1.0-alpha.1`) were published on 23 December 2026. No stable version has been published. This repository is a clean snapshot of the reviewed current files. It was initialized with a new Git history and no old commits, branches, tags, or pull requests were imported. The former working repository is retained separately as the private `Honestly-archive-2` archive; keep that archive private because it contains earlier research versions and closed PR #1. This repository is a clean snapshot of the reviewed current files. It was initialized with a new Git history and no old commits, branches, tags, or pull requests were imported. The former working repository is retained separately as the private `Honestly-archive-2` archive; keep that archive private because it contains earlier research versions and closed PR #1.
+**Current status:** HONESTLY is a publicly available pre-alpha project. The source repository and first downloadable alpha pre-release (`v0.1.0-alpha.1`) were published on 23 December 2026. No stable version has been published. This repository is a clean snapshot of the reviewed current files. It was initialized with a new Git history and no old commits, branches, tags, or pull requests were imported. The former working repository is retained separately as the private `Honestly-archive-2` archive; keep that archive private because it contains earlier research versions and closed PR #1.
 
 The initial alpha release workflow completed successfully and required confirmation of a trusted-adult review of the distributable package and the public profile. Those confirmations are release-workflow attestations, not independent legal advice or a guarantee of non-infringement. The broader source-by-source rights and provenance review of the research materials is still incomplete and should be completed before subsequent releases.
 
@@ -23,7 +23,7 @@ The initial alpha release workflow completed successfully and required confirmat
 
 ## Phase 2 — Distribution and host checks
 
-The same current-file snapshot passed package validation and the distribution tests in the former private archive. Its successful source build is recorded in [run 51419719898](https://github.com/chrisdev5341/Honestly-archive-2/actions/runs/51419719898). The validation workflow on this repository passed and produced the current downloadable artifact. The stale checksum file was deliberately not copied. The workflow generates and verifies a fresh `SHA256SUMS.txt` from the exact ZIP and Project-context files in each main-branch build artifact. The latest build passed on the current reviewed file snapshot: [run 51428361472](https://github.com/chrisdev5341/Honestly/actions/runs/51428361472). Its artifact contains the Skill ZIP, Project context, and verified checksum file.
+The same current-file snapshot passed package validation and the distribution tests in the former private archive. Its successful source build is recorded in [run 51419719898](https://github.com/chrisdev5341/Honestly-archive-2/actions/runs/51419719898). The validation workflow on this repository passed and produced the current downloadable artifact. The workflow generates and verifies a fresh `SHA256SUMS.txt` from the exact ZIP and Project-context files in each main-branch build artifact. The release workflow then rebuilt the same distribution, reran the tests and checksum verification, and uploaded the three assets to [HONESTLY v0.1.0-alpha.1](https://github.com/chrisdev5341/Honestly/releases/tag/v0.1.0-alpha.1).
 
 - [x] Run `python scripts/package_skill.py --check-only` for the source snapshot.
 - [x] Run `python -m unittest discover -s tests -p 'test_skill_distribution.py' -v` for the source snapshot.
@@ -35,7 +35,7 @@ The same current-file snapshot passed package validation and the distribution te
 - [x] Download and inspect the new repository's build artifact; the maintainer confirms that the current ZIP contents were checked.
 - [x] Generate and verify fresh SHA-256 checksums for the exact new `honestly.zip` and `HONESTLY_PROJECT_CONTEXT.md` files. The checksum step passed in [run 51428361472](https://github.com/chrisdev5341/Honestly/actions/runs/51428361472); the checksum file is included in that run's downloadable artifact.
 
-## Phase 3 — Public repository follow-up and first versioned release
+## Phase 3 — Post-publication follow-up and future releases
 
 - [ ] Complete an independent source-by-source rights/provenance review of all research references before the next release. The initial workflow's rights-review confirmation covered the distributable package and is not a full research audit.
 - [x] Confirm that the latest completed secret scan passed with no findings reported; see the [Secret scan workflow](https://github.com/chrisdev5341/Honestly/actions/workflows/secret-scan.yml).
@@ -48,6 +48,8 @@ The same current-file snapshot passed package validation and the distribution te
 - [x] State in the release notes that behavioral efficacy has not yet been established and identify the Claude web-app smoke test as the only tested host surface.
 
 ## Status and claims
+
+The first public pre-release, `v0.1.0-alpha.1`, is available from [GitHub Releases](https://github.com/chrisdev5341/Honestly/releases/tag/v0.1.0-alpha.1). It is an alpha pre-release, not a stable version.
 
 This repository contains a clean file snapshot, not a history rewrite of the former archive. The source repository and `v0.1.0-alpha.1` release are public; the old `Honestly-archive-2` repository and its historical PR #1 remain private if the goal is to keep earlier research versions inaccessible. The clean history and alpha publication do not themselves establish full copyright clearance.
 
