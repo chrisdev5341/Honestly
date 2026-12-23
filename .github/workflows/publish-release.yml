@@ -43,6 +43,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Record exact source commit
+        id: source
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
       - name: Validate release version
         env:
           VERSION: ${{ inputs.version }}
@@ -72,7 +76,7 @@ jobs:
       - name: Prepare release notes
         env:
           VERSION: ${{ inputs.version }}
-          SOURCE_SHA: ${{ github.sha }}
+          SOURCE_SHA: ${{ steps.source.outputs.sha }}
         run: |
           cat > RELEASE_NOTES.md <<EOF
           # HONESTLY ${VERSION}
@@ -106,7 +110,7 @@ jobs:
             dist/HONESTLY_PROJECT_CONTEXT.md \
             dist/SHA256SUMS.txt \
             --repo "$GITHUB_REPOSITORY" \
-            --target main \
+            --target "$SOURCE_SHA" \
             --title "HONESTLY $VERSION" \
             --prerelease \
             --notes-file RELEASE_NOTES.md
