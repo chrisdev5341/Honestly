@@ -1,0 +1,57 @@
+name: Bug report
+description: Report a reproducible problem with the Skill, package, or repository tooling.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include private conversations, personal information, API keys, or access tokens.
+        Use a synthetic or redacted example.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Skill behavior
+        - Skill loading or activation
+        - Packaging or validation
+        - Documentation
+        - GitHub Actions
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host and model
+      description: Include the exact product/surface and model/version when known.
+      placeholder: Codex CLI, model/version
+    validations:
+      required: false
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Give the smallest synthetic prompt or steps that reproduce the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and checks
+      description: Date, Skill commit/version, relevant settings, and tests already run.
+    validations:
+      required: false

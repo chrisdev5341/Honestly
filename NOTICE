@@ -1,0 +1,25 @@
+# Copyright and third-party notices
+
+Copyright © 2026 HONESTLY Project maintainer.
+
+## Original HONESTLY Skill
+
+The project maintainer identifies the HONESTLY Agent Skill in `.agents/skills/honestly/` as a project they created, directed, selected, and edited. The Apache License, Version 2.0, is intended to apply only to protectable project material that the maintainer owns or is authorized to license. Where generative AI has assisted with drafting or editing, the existence and scope of copyright depend on the human creative contribution in the final expression. This notice does not claim authorship or exclusive rights in output generated solely by an AI system, third-party expression, or source material owned by someone else.
+
+The Apache license grants permission to use, reproduce, modify, and distribute the covered original material under its terms. It does not transfer copyright ownership to users.
+
+## Project documentation and software
+
+Original project-authored documentation, packaging utilities, tests, and other contributions are made available under Apache-2.0 only to the extent that the relevant contributor owns or is authorized to license that material. Contributors retain copyright in their own contributions unless they separately agree otherwise.
+
+## Third-party research and other sources
+
+The research papers, articles, books, preprints, datasets, benchmark materials, official documentation, software repositories, and other third-party works cited or discussed in `docs/research/` remain the property of their respective authors, publishers, and rights holders. HONESTLY does not claim ownership of those underlying works, their findings, data, or ideas.
+
+The research documents contain bibliographic references, links, short factual summaries, and project analysis. They are intended to describe findings in independent wording rather than reproduce the source publications. Any Apache-2.0 grant applies only to original expression that the relevant project contributor owns or is authorized to license; it does not relicense the cited source works. See `docs/research/RIGHTS_AND_REUSE.md` for the project's source-use policy and its remaining review limits.
+
+Citations identify sources; they do not by themselves grant permission to reproduce source material. Any quotation, image, dataset, code excerpt, or other third-party material remains subject to its own licence, copyright notice, terms, and applicable law. Check the original source before reusing such material.
+
+## Apache license appendix
+
+The bracketed copyright line in the unmodified Apache-2.0 license appendix is the licence's standard example template. It is not a separate project copyright notice. The attribution and scope for HONESTLY's original material are described in this file.

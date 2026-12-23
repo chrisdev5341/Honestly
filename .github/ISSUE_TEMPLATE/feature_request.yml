@@ -1,0 +1,33 @@
+name: Feature request
+description: Propose a focused improvement grounded in a real use case.
+title: "[Proposal]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or unmet need
+      description: What task currently fails or takes unnecessary effort?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Example or evidence
+      description: Describe a reproducible or observed case. Use synthetic or redacted content.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Smallest useful change
+      description: Explain the proposed change and why existing guidance does not already solve it.
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Risks and trade-offs
+      description: Consider complexity, verbosity, cost, permissions, privacy, and regressions.
+    validations:
+      required: false

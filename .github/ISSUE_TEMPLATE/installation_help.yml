@@ -1,0 +1,73 @@
+name: Installation help
+description: Get help installing or loading the HONESTLY Skill.
+title: "[Installation] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for installation or Skill-discovery problems. Do not include passwords, API keys, access tokens, private conversations, or personal information. If you attach a screenshot, hide account details first.
+  - type: input
+    id: host
+    attributes:
+      label: AI application
+      description: Which application are you using? For example, ChatGPT, Codex, Claude, or Google Antigravity.
+      placeholder: Application name
+    validations:
+      required: true
+  - type: input
+    id: surface
+    attributes:
+      label: Application surface
+      description: For example, web app, desktop app, CLI, IDE extension, Cowork, or API.
+      placeholder: Surface or version
+    validations:
+      required: true
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+      description: Include the version if you know it.
+      placeholder: Windows, macOS, Linux, ChromeOS, or other
+    validations:
+      required: true
+  - type: dropdown
+    id: installation-method
+    attributes:
+      label: Installation method
+      options:
+        - Uploaded honestly.zip
+        - Opened the repository as a project
+        - Copied the Skill folder manually
+        - Used an API
+        - Other or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What steps did you take?
+      description: List the steps in order. Remove any private information.
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the exact error message if one appeared. Do not include secrets or private data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Privacy check
+      options:
+        - label: I checked that this report contains no passwords, API keys, access tokens, private messages, or personal information.
+          required: true
