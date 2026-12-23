@@ -68,11 +68,11 @@ You do not need the full repository just to use the Skill.
 
 **Which download do you need?**
 
-Use \`honestly.zip\` from the [latest successful GitHub Actions package build](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335). This contains the Skill and its supporting files, ready for upload.
+Use \`honestly.zip\` from the [latest successful GitHub Actions package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml). This contains the Skill and its supporting files, ready for upload.
 
 The full repository is a much larger download containing the Skill plus research, documentation, and tests. You do not need all those additional files to install HONESTLY in Claude.
 
-1. **Download HONESTLY:** Open the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335), download the outer Actions artifact, extract it, and use the inner \`honestly.zip\`.
+1. **Download HONESTLY:** Open the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml), download the outer Actions artifact, extract it, and use the inner \`honestly.zip\`.
 2. **Open Claude:** Go to [claude.ai/plugins](https://claude.ai/plugins) or open Claude and select **Plugins**.
 3. **Upload the Skill:** Select **Add → Upload plugin**. Some accounts show **Customize → Skills → Upload a skill** instead.
 4. **Choose the file:** Find \`honestly.zip\` in your Downloads folder and select it.
@@ -121,7 +121,7 @@ A Skill saved only on your computer is not automatically available in an online 
 
 **Which download do you need?**
 
-Use \`honestly.zip\` from the [latest successful GitHub Actions package build](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335), just as you would for normal Claude chats. It contains the Skill that you upload to your Claude account.
+Use \`honestly.zip\` from the [latest successful GitHub Actions package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml), just as you would for normal Claude chats. It contains the Skill that you upload to your Claude account.
 
 The full repository contains the same Skill inside a larger collection of project files. You do not need to download the entire repository for this method.
 
@@ -161,11 +161,11 @@ Native ChatGPT Skills are available only in eligible Business, Enterprise, Healt
 
 **Which download do you need?**
 
-Use \`honestly.zip\` from the [latest successful GitHub Actions package build](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335). This is the smaller package containing the actual Skill and its supporting files.
+Use \`honestly.zip\` from the [latest successful GitHub Actions package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml). This is the smaller package containing the actual Skill and its supporting files.
 
 The full repository contains much more than the Skill, such as research, documentation, and tests. You do not need those additional files for a native Skill upload.
 
-1. **Download HONESTLY:** Open the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335), download the outer Actions artifact, extract it, and use the inner \`honestly.zip\`.
+1. **Download HONESTLY:** Open the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml), download the outer Actions artifact, extract it, and use the inner \`honestly.zip\`.
 2. **Open ChatGPT:** Go to ChatGPT and select **Plugins** in the sidebar.
 3. **Find Skills:** Open **Plugin Directory → Skills**.
 4. **Upload HONESTLY:** Select **Add → Upload from your computer**.
@@ -185,13 +185,13 @@ A Project is a separate workspace in ChatGPT. You add HONESTLY's instructions an
 
 **Which download do you need?**
 
-For this method, use \`HONESTLY_PROJECT_CONTEXT.md\` from the [latest successful GitHub Actions package build](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335).
+For this method, use \`HONESTLY_PROJECT_CONTEXT.md\` from the [latest successful GitHub Actions package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml).
 
 This is a context file specifically prepared for use in a regular chatbot. It is not the same as \`honestly.zip\`, which is intended for installing the Skill.
 
 The full repository contains both the project documentation and the Skill, but you only need the context file and the Project instructions for this method.
 
-1. **Download the context file:** Open the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335), download the outer Actions artifact, and extract \`HONESTLY_PROJECT_CONTEXT.md\`.
+1. **Download the context file:** Open the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml), download the outer Actions artifact, and extract \`HONESTLY_PROJECT_CONTEXT.md\`.
 2. **Create a Project:** Open ChatGPT and select **Projects → New Project**.
 3. **Name it:** Enter **HONESTLY** and open your new Project.
 4. **Upload the file:** Find the Project's files or sources section and upload \`HONESTLY_PROJECT_CONTEXT.md\` from your Downloads folder.
@@ -438,7 +438,7 @@ The same core HONESTLY guidance can also be used without installing the Skill. T
 
 **Publicly published pre-alpha project:** the source repository became publicly available on 23 December 2026. No tagged GitHub Release has been created yet. Installation routes are documented. A basic installation and invocation smoke test passed in the Claude web app; other host surfaces remain untested. No behavioral improvement is claimed.
 
-**Current downloads:** Until a tagged GitHub Release is created, use the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/runs/51423328335) in GitHub Actions. Its downloadable artifact is temporary and is scheduled to expire on 6 January 2027.
+**Current downloads:** Until a tagged GitHub Release is created, use the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml) in GitHub Actions. GitHub Actions artifacts are temporary and expire automatically; download the latest successful build before it expires.
 
 Platform compatibility and evaluation information is documented in [Platform compatibility](docs/COMPATIBILITY.md) and the [release checklist](docs/RELEASE_CHECKLIST.md). No benchmark improvement is claimed.
 
