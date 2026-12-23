@@ -438,7 +438,7 @@ The same core HONESTLY guidance can also be used without installing the Skill. T
 
 **Publicly published pre-alpha project:** the source repository became publicly available on 23 December 2026. No tagged GitHub Release has been created yet. Installation routes are documented. A basic installation and invocation smoke test passed in the Claude web app; other host surfaces remain untested. No behavioral improvement is claimed.
 
-**Current downloads:** Until a tagged GitHub Release is created, use the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml) in GitHub Actions. GitHub Actions artifacts are temporary and expire automatically; download the latest successful build before it expires.
+**Current downloads:** A tagged pre-release can be downloaded from [GitHub Releases](https://github.com/chrisdev5341/Honestly/releases) once published. Until then, use the [latest successful package build](https://github.com/chrisdev5341/Honestly/actions/workflows/skill-package.yml) in GitHub Actions. GitHub Actions artifacts are temporary and expire automatically. The [Publish HONESTLY pre-release workflow](https://github.com/chrisdev5341/Honestly/actions/workflows/publish-release.yml) creates the first tagged release after the rights and public-profile reviews have been confirmed.
 
 Platform compatibility and evaluation information is documented in [Platform compatibility](docs/COMPATIBILITY.md) and the [release checklist](docs/RELEASE_CHECKLIST.md). No benchmark improvement is claimed.
 
