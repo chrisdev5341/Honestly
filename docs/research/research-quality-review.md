@@ -2,7 +2,7 @@
 
 **Review date:** December 22, 2026  
 **Scope:** Cross-principle review and eight supporting research dossiers  
-**Purpose:** Editorial and methodological assessment before public release  
+**Purpose:** Editorial and methodological assessment for the publicly available repository and the next versioned release  
 **Status:** Revised narrative review; dossier-level bibliographic and source-use verification remains in progress
 
 ## Executive assessment
