@@ -1,6 +1,6 @@
 # HONESTLY — Project Charter
 
-> **Status:** Pre-alpha release candidate · first public release pending package inspection and host smoke tests  
+> **Status:** Publicly published pre-alpha project · source repository made public on 23 December 2026 · tagged GitHub Release not yet created  
 > **Document role:** Product and engineering source of truth  
 > **Last reviewed:** 2026-12-23
 
