@@ -42,6 +42,12 @@ Before installing, it helps to understand the difference between the available d
 
 ---
 
+### Get the skill here:
+
+![Get the skill here](./GitHub%20skill%20zip%20download%20guide%201080p%20%282%29.gif)
+
+---
+
 ### Quick download — for experienced users
 
 Already know how Agent Skills work? Here is the quickest way to get HONESTLY:
